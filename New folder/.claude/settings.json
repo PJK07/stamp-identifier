@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/USER/Documents/pjk4/Stamp-identifier/**)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(python -m pip install -r requirements.txt)",
+      "Bash(python bot.py)",
+      "Bash(curl -s \"https://platform.openai.com/docs/guides/tools-web-search\" -A \"Mozilla/5.0\" -o /dev/null -w \"%{http_code}\")",
+      "WebFetch(domain:platform.openai.com)",
+      "WebFetch(domain:openai.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:sgbaldwins.com)",
+      "WebFetch(domain:www.stampworld.com)",
+      "WebFetch(domain:www.stanleygibbons.com)",
+      "WebFetch(domain:apify.com)",
+      "WebFetch(domain:docs.apify.com)",
+      "Bash(python -m pip install apify-client)",
+      "WebFetch(domain:www.delcampe.net)",
+      "WebFetch(domain:www.hipstamp.com)",
+      "Bash(pip install *)"
+    ]
+  }
+}
